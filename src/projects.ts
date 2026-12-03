@@ -237,7 +237,13 @@ export const projects: Project[] = [
       'MongoDB',
       'Cassandra',
     ],
-    screenshots: [],
+    screenshots: [
+      shot(
+        'Link management & analytics',
+        'tinyurl-overview',
+        'TinyURL interface showing user creation, shortened links and click analytics',
+      ),
+    ],
     live: 'https://etinyurl.vercel.app/',
     backend: github + 'tinyurl',
     frontend: github + 'tinyurl-frontend',
